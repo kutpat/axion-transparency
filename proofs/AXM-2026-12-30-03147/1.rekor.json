@@ -1,0 +1,34 @@
+{
+  "body": "eyJhcGlWZXJzaW9uIjoiMC4wLjEiLCJraW5kIjoiaGFzaGVkcmVrb3JkIiwic3BlYyI6eyJkYXRhIjp7Imhhc2giOnsiYWxnb3JpdGhtIjoic2hhMjU2IiwidmFsdWUiOiJiODkwOTQ5NzdkNGMwMzUwMjI4MWVlODdmYTZkYWNjOWY5Y2M4MmVjMTNhYmI5OGFiNDgzMGM1NTIyYjgzNDMwIn19LCJzaWduYXR1cmUiOnsiY29udGVudCI6Ik1FUUNJRlBZblQwQTQ3OTdYdW5weWpYeHVBMzVYNzBJMGtFT0xYSDM0a2NXK2JxL0FpQm1RWEp4eXpPYkt3N0ZnU0Qzd2wvbThMS0c0RmE4czBtWXpTZ0Z5NkZ2QUE9PSIsInB1YmxpY0tleSI6eyJjb250ZW50IjoiTFMwdExTMUNSVWRKVGlCUVZVSk1TVU1nUzBWWkxTMHRMUzBLVFVacmQwVjNXVWhMYjFwSmVtb3dRMEZSV1VsTGIxcEplbW93UkVGUlkwUlJaMEZGZFhseVpTOHlVVWxzY1VOd04yNDFkSFppZG1wSVJERnBWbUU0VVFweE5GcDVha0Z2U0Vobk9TdGFNRWRVWnk5dE16TkhTak5zZDNSNWFHTnhkSEF4YzB0MWFUbHFlV05STjJ0VGQyeGlNemxCYkV0TmRYbDNQVDBLTFMwdExTMUZUa1FnVUZWQ1RFbERJRXRGV1MwdExTMHRDZz09In19fX0=",
+  "entry_uuid": "3f28651b144fe93c23229ebc64958a95ba152d2584a954ba5036287b3311ddcac7816b6613739216",
+  "integrated_time": 1798640317,
+  "key_id": "axion-2026-09",
+  "log_id": "c0d23d6ad406973f9559f3ba2d1ca01f84147d8ffc5b8445c224f98b9591801d",
+  "log_index": 4652292831,
+  "public_key_pem": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEuyre/2QIlqCp7n5tvbvjHD1iVa8Q\nq4ZyjAoHHg9+Z0GTg/m33GJ3lwtyhcqtp1sKui9jycQ7kSwlb39AlKMuyw==\n-----END PUBLIC KEY-----\n",
+  "verification": {
+    "inclusionProof": {
+      "checkpoint": "rekor.sigstore.dev - 4550998590437189948\n305228056\nJtQZ8YW0wndNA/To0xsvoRg4uyuWyp1qv6uFh/3/abs=\n\n\u2014 rekor.sigstore.dev wNI9ajBFAiA0WC0h/JAyEg2DZJlZlN/OcT0bXTtGGvXt8Fexxm23cwIhALDt3MkcFRp9w5hZkBzSjtpQAM5GfepT7JYyKvTQihn9\n",
+      "hashes": [
+        "5966637c166fda124323eea62b8666be97b6fca3ca5db0455589f9f46a98fbd6",
+        "968a359186a42d141b4fd53b57109eac68d991b38f6cad9c76f93beec120fa99",
+        "17e206df202056cbfe0dbdc99f02d3b84cb7c820bc39d3a77cbc290b88a3975f",
+        "c199b33197dec1aed91ec4df667436f582abb47e0e513a2092ae93852a32ac9d",
+        "effa19e84fa7471b78d825c1353694ce0f96d2c6e5565756d1a673f35e0d3b73",
+        "fec65649109ec4253d99e46ded5664603f7823798f7021ef00cea9ddd703982c",
+        "45d3df5654098c138a467e7160fa2223fc2f297d2f94861f108d63abff7fb0ed",
+        "28ed3ced403f76cc0981e52366c852026d1e6c22a325fd893ad3783bbc662a1f",
+        "e2a7bf0d6ddda6fde82c984b7f086b2a8665639cbd18bb8630f3ec0fbadf72ef",
+        "eb664690c175312936936cd7df32eda1d16bf8c7dd64a52d95804025bbef5958",
+        "0de12ccb347e2ce635c1b8180bcfcd2d669a5d1f96422eb001bbadeadef7c620",
+        "6d027df0081afad09088f89533ecfd18ee9fe66e7b3bc0e244415a91bf8e7f0e",
+        "8e046c5712199adfe8c1b95f087b12de61051ca78867b7e058ae6f42f3e0ff2d",
+        "14e85160ef45bb6e1f9065dea459ba46272f0d254ea334166585ba688bcc672d"
+      ],
+      "logIndex": 305228045,
+      "rootHash": "26d419f185b4c2774d03f4e8d31b2fa11838bb2b96ca9d6abfab8587fdff69bb",
+      "treeSize": 305228056
+    },
+    "signedEntryTimestamp": "MEYCIQDFrc+SvzUstjDHct8llmb5Y1WcGeZmH5t6HccbVfOTLwIhAKW/9s5UxO63IKsL5CWaRkUB9mhnZGRMZmwVOddHWwtr"
+  }
+}
